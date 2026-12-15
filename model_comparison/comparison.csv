@@ -1,0 +1,3 @@
+strategy,batches,trades,ending_cash_inr,net_return_pct,batch_close_max_drawdown_pct,beat_nifty_after_costs_pct
+logistic,45,135,102437.25891207,2.43725891,10.43795886,49.62962963
+momentum,45,135,91146.83447431,-8.85316553,15.93185829,41.48148148
